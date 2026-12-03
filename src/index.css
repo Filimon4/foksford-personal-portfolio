@@ -1,0 +1,20 @@
+@import 'tailwindcss';
+
+/* static: переменные нужны и в CSS Modules */
+@theme static {
+  --color-background: #0f1115;
+  --color-foreground: #e6e8eb;
+  --color-muted: #9aa1ac;
+  --color-border: #262a33;
+  --color-accent: #5eead4;
+  --font-sans: Inter, system-ui, sans-serif;
+}
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  background: var(--color-background);
+  color: var(--color-foreground);
+}
