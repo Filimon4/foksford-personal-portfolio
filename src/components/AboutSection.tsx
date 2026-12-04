@@ -1,5 +1,5 @@
 import type { About } from '../content/content'
-import styles from './AboutSection.module.css'
+import styles from './PageSection.module.css'
 
 export function AboutSection({ about }: { about: About }) {
   return (
