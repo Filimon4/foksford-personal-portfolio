@@ -1,4 +1,5 @@
 import type { Contacts } from '../content/content'
+import { ExternalLink } from './ExternalLink'
 import { PageSection } from './PageSection'
 
 export function ContactsSection({ contacts }: { contacts: Contacts }) {
@@ -12,9 +13,7 @@ export function ContactsSection({ contacts }: { contacts: Contacts }) {
         </li>
         {contacts.links.map(({ label, url }) => (
           <li key={label}>
-            <a className="hover:underline" href={url} target="_blank" rel="noreferrer">
-              {label} ↗
-            </a>
+            <ExternalLink url={url} label={label} />
           </li>
         ))}
       </ul>

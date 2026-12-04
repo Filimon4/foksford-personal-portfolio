@@ -8,6 +8,8 @@
   --color-surface: #181b22;
   --color-border: #2a2f3a;
   --color-accent: #4f9cf9;
+  /* 1120px содержимого по макету и поля по 20px */
+  --container-page: 72.5rem;
   --font-sans: Inter, system-ui, sans-serif;
 }
 

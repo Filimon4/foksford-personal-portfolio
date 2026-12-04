@@ -11,7 +11,7 @@ export function App() {
   return (
     <>
       <Navigation sections={sections} />
-      <main className="mx-auto max-w-[72.5rem] px-5">
+      <main className="mx-auto max-w-page px-5">
         <AboutSection about={content.about} />
         <SkillsSection skills={content.skills} />
         <CasesSection cases={content.cases} />

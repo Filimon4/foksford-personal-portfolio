@@ -1,4 +1,5 @@
 import type { Cases } from '../content/content'
+import { ExternalLink } from './ExternalLink'
 import { PageSection } from './PageSection'
 
 export function CasesSection({ cases }: { cases: Cases }) {
@@ -11,12 +12,8 @@ export function CasesSection({ cases }: { cases: Cases }) {
             <p className="text-muted">{description}</p>
             <p className="text-sm font-medium text-muted">{stack.join(' · ')}</p>
             <div className="flex gap-4 text-sm font-medium text-accent">
-              <a className="hover:underline" href={codeUrl} target="_blank" rel="noreferrer">
-                Код ↗
-              </a>
-              <a className="hover:underline" href={demoUrl} target="_blank" rel="noreferrer">
-                Демо ↗
-              </a>
+              <ExternalLink url={codeUrl} label="Код" />
+              <ExternalLink url={demoUrl} label="Демо" />
             </div>
           </li>
         ))}
