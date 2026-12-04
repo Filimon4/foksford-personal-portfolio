@@ -13,8 +13,13 @@ export interface About extends Section {
   contactLabel: string;
 }
 
-export interface Skills extends Section {
+export interface SkillGroup {
+  title: string;
   items: string[];
+}
+
+export interface Skills extends Section {
+  groups: SkillGroup[];
 }
 
 export interface Case {
@@ -51,25 +56,30 @@ export const content: Content = {
     id: "about",
     title: "Обо мне",
     name: "Рыков Ефим",
-    role: "Node.js fullstack-разработчик",
+    role: "Middle+ Node.js backend-разработчик",
     paragraphs: [
-      "Начинающий разработчик. Делаю веб-приложения целиком: интерфейс, серверную часть и базу данных.",
-      "Здесь собраны мои навыки, работы и способы со мной связаться.",
+      "Больше четырёх лет разрабатываю серверную часть на Node.js, TypeScript и NestJS. Сейчас работаю с микросервисами интернет-провайдера: интеграции, базы данных, логирование и диагностика.",
+      "Москва. Удалённо или гибрид.",
+      "Английский — B2",
     ],
     contactLabel: "Связаться",
   },
   skills: {
     id: "skills",
     title: "Навыки",
-    items: [
-      "JavaScript",
-      "TypeScript",
-      "Node.js",
-      "Express",
-      "React",
-      "PostgreSQL",
-      "Git",
-      "Docker",
+    groups: [
+      {
+        title: "Языки и фреймворки",
+        items: ["TypeScript", "JavaScript", "Node.js", "NestJS", "Express", "GraphQL"],
+      },
+      {
+        title: "Данные",
+        items: ["PostgreSQL", "Redis", "RabbitMQ", "Prisma"],
+      },
+      {
+        title: "Инфраструктура",
+        items: ["Docker", "CI/CD", "Linux", "Nginx", "Git"],
+      },
     ],
   },
   cases: {
@@ -77,35 +87,21 @@ export const content: Content = {
     title: "Проекты",
     items: [
       {
-        title: "Пример проекта 1",
-        description: "Краткое описание: что сделано и какую задачу решает.",
-        stack: ["Node.js", "React", "PostgreSQL"],
-        codeUrl: "https://github.com/username/example-1",
-        demoUrl: "https://example.com/demo-1",
-      },
-      {
-        title: "Пример проекта 2",
-        description: "Краткое описание: что сделано и какую задачу решает.",
-        stack: ["Node.js", "React", "PostgreSQL"],
-        codeUrl: "https://github.com/username/example-2",
-        demoUrl: "https://example.com/demo-2",
-      },
-      {
-        title: "Пример проекта 3",
-        description: "Краткое описание: что сделано и какую задачу решает.",
-        stack: ["Node.js", "React", "PostgreSQL"],
-        codeUrl: "https://github.com/username/example-3",
-        demoUrl: "https://example.com/demo-3",
+        title: "Сайт-портфолио",
+        description: "Этот сайт: макет в Figma, вёрстка и публикация на GitHub Pages.",
+        stack: ["React", "TypeScript", "Vite", "Tailwind"],
+        codeUrl: "https://github.com/Filimon4/foksford-personal-portfolio",
+        demoUrl: "https://filimon4.github.io/foksford-personal-portfolio/",
       },
     ],
   },
   contacts: {
     id: "contacts",
     title: "Контакты",
-    email: "email@example.com",
+    email: "f.rykov@bk.ru",
     links: [
-      { label: "GitHub", url: "https://github.com/username" },
-      { label: "Telegram", url: "https://t.me/username" },
+      { label: "GitHub", url: "https://github.com/Filimon4" },
+      { label: "Telegram", url: "https://t.me/FILIMONN" },
     ],
   },
 };
