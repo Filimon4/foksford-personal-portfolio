@@ -22,6 +22,19 @@ export interface Skills extends Section {
   groups: SkillGroup[];
 }
 
+export interface Job {
+  company: string;
+  role: string;
+  period: string;
+  achievements: string[];
+  stack: string[];
+}
+
+export interface Experience extends Section {
+  /** Места работы, новые сверху */
+  items: Job[];
+}
+
 export interface Case {
   title: string;
   description: string;
@@ -47,6 +60,7 @@ export interface Contacts extends Section {
 export interface Content {
   about: About;
   skills: Skills;
+  experience: Experience;
   cases: Cases;
   contacts: Contacts;
 }
@@ -79,6 +93,48 @@ export const content: Content = {
       {
         title: "Инфраструктура",
         items: ["Docker", "CI/CD", "Linux", "Nginx", "Git"],
+      },
+    ],
+  },
+  experience: {
+    id: "experience",
+    title: "Опыт работы",
+    items: [
+      {
+        company: "ИНСИС",
+        role: "Node.js backend-разработчик",
+        period: "Май 2025 — настоящее время",
+        achievements: [
+          "Разрабатывал и поддерживал 4+ микросервиса на NestJS и Koa в высоконагруженной инфраструктуре оператора связи.",
+          "Добавил сквозной Trace ID в межсервисные запросы: скорость нахождения ошибок улучшилась на 13%.",
+          "Оптимизировал индексы базы данных: время ответа снизилось на 9–15%.",
+          "С нуля реализовал интеграцию чата сайта с CRM — от проектирования до релиза и поддержки.",
+        ],
+        stack: ["Node.js", "TypeScript", "NestJS", "PostgreSQL", "Prisma ORM", "Redis", "RabbitMQ", "Docker", "Graylog", "Sentry"],
+      },
+      {
+        company: "One rp",
+        role: "Node.js backend-разработчик",
+        period: "Ноябрь 2023 — май 2025",
+        achievements: [
+          "Разрабатывал игровые механики в backend-команде, обмен данными с клиентом — через WebSocket.",
+          "Разработал GraphQL API на NestJS и Apollo Server.",
+          "Оптимизировал базу данных: кэширование в Redis и рефакторинг SQL-запросов.",
+          "Внедрил gitflow и CI/CD, что значительно ускорило релизы.",
+        ],
+        stack: ["Node.js", "TypeScript", "NestJS", "GraphQL", "Apollo Server", "TypeORM", "Redis", "WebSocket", "Nginx", "CI/CD"],
+      },
+      {
+        company: "Sawtech",
+        role: "Junior Node.js backend-разработчик",
+        period: "Ноябрь 2022 — ноябрь 2023",
+        achievements: [
+          "Разрабатывал REST API на Node.js и NestJS.",
+          "Работал с базой данных PostgreSQL.",
+          "Тестировал backend-сервисы.",
+          "Работал с системой контроля версий и CI.",
+        ],
+        stack: ["Node.js", "TypeScript", "JavaScript", "NestJS", "REST API", "Prisma ORM", "PostgreSQL"],
       },
     ],
   },
