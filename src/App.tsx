@@ -1,18 +1,20 @@
 import { AboutSection } from './components/AboutSection'
+import { CasesSection } from './components/CasesSection'
 import { ContactsSection } from './components/ContactsSection'
 import { Navigation } from './components/Navigation'
 import { SkillsSection } from './components/SkillsSection'
 import { content } from './content/content'
 
-const sections = [content.about, content.skills, content.contacts]
+const sections = [content.about, content.skills, content.cases, content.contacts]
 
 export function App() {
   return (
     <>
       <Navigation sections={sections} />
-      <main className="mx-auto max-w-3xl px-4">
+      <main className="mx-auto max-w-[72.5rem] px-5">
         <AboutSection about={content.about} />
         <SkillsSection skills={content.skills} />
+        <CasesSection cases={content.cases} />
         <ContactsSection contacts={content.contacts} />
       </main>
     </>
