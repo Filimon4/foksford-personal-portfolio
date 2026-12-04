@@ -1,4 +1,5 @@
 @import 'tailwindcss';
+@import '@fontsource-variable/inter';
 
 /* static: переменные нужны и в CSS Modules */
 @theme static {
@@ -10,7 +11,7 @@
   --color-accent: #4f9cf9;
   /* 1120px содержимого по макету и поля по 20px */
   --container-page: 72.5rem;
-  --font-sans: Inter, system-ui, sans-serif;
+  --font-sans: 'Inter Variable', Inter, system-ui, sans-serif;
 }
 
 :root {

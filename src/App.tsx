@@ -10,9 +10,9 @@ const sections = [content.about, content.skills, content.cases, content.contacts
 export function App() {
   return (
     <>
-      <Navigation sections={sections} />
+      <Navigation name={content.about.name} sections={sections} />
       <main className="mx-auto max-w-page px-5">
-        <AboutSection about={content.about} />
+        <AboutSection about={content.about} contactsId={content.contacts.id} />
         <SkillsSection skills={content.skills} />
         <CasesSection cases={content.cases} />
         <ContactsSection contacts={content.contacts} />

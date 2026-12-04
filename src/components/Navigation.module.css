@@ -5,7 +5,20 @@
   border-bottom: 1px solid var(--color-border);
 }
 
+/* Прозрачная рамка держит место под индикатор активного раздела */
+.link {
+  display: block;
+  padding-bottom: 4px;
+  border-bottom: 2px solid transparent;
+  color: var(--color-muted);
+}
+
 .link:hover,
 .link:focus-visible {
   color: var(--color-accent);
+}
+
+.link[aria-current] {
+  color: var(--color-accent);
+  border-bottom-color: var(--color-accent);
 }

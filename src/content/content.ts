@@ -9,6 +9,8 @@ export interface About extends Section {
   name: string;
   role: string;
   paragraphs: string[];
+  /** Подпись кнопки, ведущей к контактам */
+  contactLabel: string;
 }
 
 export interface Skills extends Section {
@@ -54,6 +56,7 @@ export const content: Content = {
       "Начинающий разработчик. Делаю веб-приложения целиком: интерфейс, серверную часть и базу данных.",
       "Здесь собраны мои навыки, работы и способы со мной связаться.",
     ],
+    contactLabel: "Связаться",
   },
   skills: {
     id: "skills",
