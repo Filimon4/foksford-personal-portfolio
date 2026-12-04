@@ -6,13 +6,11 @@
 
 **Status:** ready-for-agent
 
-- [ ] Пуш в main запускает сборку и деплой
-- [ ] Сайт открывается по ссылке GitHub Pages, стили и скрипты загружаются (учтён базовый путь)
+- [x] Пуш в main запускает сборку и деплой
+- [x] Сайт открывается по ссылке GitHub Pages, стили и скрипты загружаются (учтён базовый путь)
 
 ## Comments
 
 Workflow и базовый путь сделаны в коммите 80ce4ac. Репозиторий: https://github.com/Filimon4/foksford-personal-portfolio
 
-Осталось:
-
-- запушить main и проверить сайт по ссылке.
+Сайт опубликован и проверен: https://filimon4.github.io/foksford-personal-portfolio/
