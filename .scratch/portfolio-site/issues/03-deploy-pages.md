@@ -11,10 +11,8 @@
 
 ## Comments
 
-Workflow и базовый путь сделаны в коммите ee50401. Репозиторий: https://github.com/Filimon4/foksford-personal-portfolio
+Workflow и базовый путь сделаны в коммите 80ce4ac. Репозиторий: https://github.com/Filimon4/foksford-personal-portfolio
 
 Осталось:
 
-- убрать учебные .docx и .pdf из истории (коммит `init`) до первого пуша: репозиторий публичный;
-- автору включить Settings → Pages → Source: GitHub Actions;
 - запушить main и проверить сайт по ссылке.
