@@ -11,8 +11,24 @@ export interface About extends Section {
   paragraphs: string[]
 }
 
+export interface Skills extends Section {
+  items: string[]
+}
+
+export interface ContactLink {
+  label: string
+  url: string
+}
+
+export interface Contacts extends Section {
+  email: string
+  links: ContactLink[]
+}
+
 export interface Content {
   about: About
+  skills: Skills
+  contacts: Contacts
 }
 
 export const content: Content = {
@@ -24,6 +40,20 @@ export const content: Content = {
     paragraphs: [
       'Начинающий разработчик. Делаю веб-приложения целиком: интерфейс, серверную часть и базу данных.',
       'Здесь собраны мои навыки, работы и способы со мной связаться.',
+    ],
+  },
+  skills: {
+    id: 'skills',
+    title: 'Навыки',
+    items: ['JavaScript', 'TypeScript', 'Node.js', 'Express', 'React', 'PostgreSQL', 'Git', 'Docker'],
+  },
+  contacts: {
+    id: 'contacts',
+    title: 'Контакты',
+    email: 'email@example.com',
+    links: [
+      { label: 'GitHub', url: 'https://github.com/username' },
+      { label: 'Telegram', url: 'https://t.me/username' },
     ],
   },
 }
